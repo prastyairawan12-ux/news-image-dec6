@@ -19,6 +19,6 @@ A one-page newspaper front page summing up Sunday, 6 December 2026 in a single i
 python3 main.py
 ```
 
-This draws `entry.png` (1024×1024 JPEG, deterministic, no network) and writes it to `/output/entry.png`, validating the JPEG dimensions (1024×1024) and SHA-256 after the write.
+This copies the AI-illustrated `entry.png` (1024×1024 JPEG, one illustration per panel, deterministic, no network) to `/output/entry.png`, validating the JPEG dimensions (1024×1024) and SHA-256 after the write.
 
 Bounty: https://make.fun/bounty/news-image-20261206
